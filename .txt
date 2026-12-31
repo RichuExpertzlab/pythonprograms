@@ -1,0 +1,219 @@
+Operators
+1.Arithmetic (+,-,/,*,%,//,**)
+2.Assignment(=,+=,-=,*=,/=,%=)
+
+a=3
+a=a+2
+a+=2
+print(a)
+3.comparison(<,<=,>,>=,==,!=)
+a=10
+b=10
+a>=b
+4.logical(and,or,not)
+5.Membership(in ,not in)
+fruits = ["apple", "banana", "orange"]
+
+print("apple" in fruits)
+print("grapes" in fruits)
+print("grapes" not in fruits)
+6.Identity (is,is not)
+7.bitwise (&,\|,^,~,<<,>>)
+
+Richu
+
+789
+
+-15
+
+2.5
+String 
+Integer
+float
+
+
+Richu
+
+23
+
+4.5
+
+
+nested if.
+
+if condition:
+    true block
+else
+    false block    
+
+looping statements
+
+while and for
+
+while condition:
+    statements
+
+
+i=1
+
+while i<=50
+3<=50
+if i%2!=0  3%2!=0=1
+    print i  1
+
+i=3
+
+*
+**
+***
+****
+*****
+
+initialization
+condition
+value increment/decrement
+
+for i in range(1,6):
+    print(i)
+
+    for(i=0;i<5;i++)
+    {
+        s.o.p(i)
+    }
+
+    nested for looping
+
+break and continue
+
+for i in range(1,6):
+
+    if(i==3):
+        continue
+    print(i) 
+
+
+for i in range(1, 4):
+    for j in range(1, 4)
+        
+
+    print(j)
+
+
+Function
+
+
+to draw a circle
+
+
+def fun-name():
+    print("hai")
+
+fun-name()    
+
+strings
+
+name="anu"
+
+print(name[0])
+print(name[1])
+
+word="Python" 
+for i in range(6):
+    print(word[i])
+
+collection
+
+name="Richu"
+name="Anu"
+
+student="Richu"
+student="Anu"
+
+List
+
+students=["Anu","Rahul",23,5.6,True]
+print(students)
+print(students[0])
+print(students[4])
+
+
+Create a Python shopping cart program 
+where users can add, remove, search, 
+and manage products.
+Requirements:
+1. Create an empty list called cart.
+2. Display a menu:
+   - 1. Add Product
+   - 2. Remove Product
+   - 3. View Cart
+   - 4. Search Product
+   - 5. Count Products
+   - 6. Sort Products
+   - 7. Exit
+3. Allow users to select an option.
+4. Use a while loop to keep displaying the menu 
+until the user chooses Exit.
+5. Use appropriate list methods for each operation.
+
+list operators 
+
++ concantenation
+a=[10,20,30]
+b=[40,50]
+result=a+b
+
+result=[10,20,30,40,50]
+
+*
+
+a=[10,20,30]
+result=a*2
+print(result)
+
+fruits = ["Apple", "Mango"]
+
+print(fruits * 3)
+
+Tuple
+
+fruits = ("Apple", "Mango", "Orange")
+
+print(fruits)
+
+List                                    Tuple
+
+[]                                      ()
+mutable                                 immutable
+can modify values                       cannot modify values
+more methods                            fewer methods
+
+Set 
+
+list [] tuple () set {}
+
+numbers = {10, 20, 30, 40, 20, 10}
+
+print(numbers)
+
+
+Dictionary-key value pairs
+
+student = {
+    "name": "Anu",
+    "age": 20,
+    "course": "Python",
+    "mark": 85,
+   
+}
+
+print(student)
+
+{'name': 'Anu', 'age': 20, 'course': 'Python', 'mark': 85}
+
+dict_name={
+    "key":"value"
+}
+
+Dictionary properties:
+1.Ordered
+2.Mutable
